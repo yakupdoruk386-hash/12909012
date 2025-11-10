@@ -1,0 +1,13 @@
+{
+  "name": "my-pages-proxy",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "wrangler pages dev public --compatibility-date=2024-01-01",
+    "deploy": "wrangler pages deploy public"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20231025.0",
+    "typescript": "^5.0.0",
+    "wrangler": "^3.0.0"
+  }
+}
